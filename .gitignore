@@ -1,0 +1,39 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Coverage/Build
+coverage
+/build/Release
+.nyc_output
+
+# Environment variables
+.env
+.env.test
+
+# Framework/Tools Cache
+.cache
+.parcel-cache
+.next
+.nuxt
+.svelte-kit
+.docusaurus
+
+# IDE/Editor
+.vscode-test
+.node_repl_history
+
+# Package Managers
+.pnpm-store
+.yarn/*
+!.yarn/releases
